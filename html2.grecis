@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,
+	initial-scale=1.0">
+	<title>Etiquetas Esenciales en HTML</title>
+</head>
+
+<body>
+
+	<h1>Grecia Ayala Herrera (H1)</h1>
+
+	<p>
+		¡Hola! Bienvenido a esta práctica de HTML. Aquí verás cómo 
+		se usan las etiquetas fundamentales
+	</p>
+
+	<div style="background-color: #f0f0f0;  padding; 15px; border: 1px
+	solid #ccc;">
+	<h2>Lenguaje HTML (H2)</h2>
+	<p>
+		HTML son las siglas de Lenguaje de Mercado de Hipertexto
+		(HyperText Markup Lenguage) y es el lenguaje estándar
+		para crear y estructurar el contenido de las páginas web.
+		<br> El siguiente bloque muestra una imagen y un enlace:
+	</p>
+
+	<img src="html.avif" alt="Imagen de marcador de posición"
+	eidth="150" height="150">
+	<p>
+		<a herf="https://apps2018.cobachih.edu.mx/" target="
+		_blank">Visita cobach (A)</a>
+	  </p>
+	</div>
+
+	<hr>
+
+	<h3>Mi Interés Principal (H3)</h3>
+	<h4>Subtema: Listas (H4)</h4>
+	<h5>Tipo de Listas (H5)</h5>
+	<h6>Lista Desordenada vs. Ordenada (H6)</h6>
+
+	<div style="margin-bottom: 20px;">
+		<p>Mis Habilidades (Lista Desordenada - UL):</p>
+		<ul>
+			<li>HTML y Estructura</li> <li>CSS y Estilos</li>
+			<li>Lógica de Programación</li>
+		</ul>
+	</div>
+
+	<div style="morgan-bottom; 20px;">
+		<p>Pasos para Aprender HTML (Lista Ordenada - OL) :</p>
+		<ol>
+			<li>Entender las etiquetas estructurales.</li>
+			<li>Agregar texto y enlaces.</li>
+			<li>incluir imágenes y multimedia.</li>
+		</ol>
+	</div>
+
+	<p>
+	   esre es un párrafo con un texto normal y esta palabra está
+	   dentro de un
+	   <span style="color: blue; font-weight: bold;">SPAN con
+	   estilo azul y negrita</spam>
+	   para descartarla sin afectar al párrafo completo.
+	</p>
+
+</body>
+</html>
+
+
+
